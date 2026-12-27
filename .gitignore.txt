@@ -1,0 +1,15 @@
+@'
+# Arduino / PlatformIO build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+'@ | Out-File -FilePath .gitignore -Encoding utf8
